@@ -1,10 +1,17 @@
 # Would You Rather... Application Project Planning
+
 ## Wireframe / Prototype
+
 https://xd.adobe.com/view/2f221ea8-cfd5-4869-6d2c-34addcaecbc9-5913/?hints=off
+
 ## Requirements
+
 ### Views
+
 #### Login
-![Login screen for application](https://uploads.codesandbox.io/uploads/user/7edac254-d746-46cc-9d29-fbfd1d4a91e6/JF3x-udacity-would-you-rather-login.png)
+
+![Login screen for application](https://uploads.codesandbox.io/uploads/user/7edac254-d746-46cc-9d29-fbfd1d4a91e6/2eNe-udacity-would-you-rather-login.png)
+
 * Location at root
 * Form element for selecting from a list of users
 * Button element for sign in
@@ -12,8 +19,11 @@ https://xd.adobe.com/view/2f221ea8-cfd5-4869-6d2c-34addcaecbc9-5913/?hints=off
 * A user enters an address in the address bar:
     * The user is asked to sign in
     * Redirected to requested page or Error.
+
 #### Home
-![Home screen for application](https://uploads.codesandbox.io/uploads/user/7edac254-d746-46cc-9d29-fbfd1d4a91e6/ScCV-udacity-would-you-rather-home.png)
+
+![Home screen for application](https://uploads.codesandbox.io/uploads/user/7edac254-d746-46cc-9d29-fbfd1d4a91e6/iM5H-udacity-would-you-rather-home.png)
+
 * Location at [ / ]
 * Poll Previews sorted into two listings:
     * Answered
@@ -28,8 +38,11 @@ https://xd.adobe.com/view/2f221ea8-cfd5-4869-6d2c-34addcaecbc9-5913/?hints=off
     * Username
     * Teaser of the scenarios
     * A view poll button that links to Poll Detail
+
 #### Poll Detail
-![Poll screen](https://uploads.codesandbox.io/uploads/user/7edac254-d746-46cc-9d29-fbfd1d4a91e6/Uobr-udacity-would-you-rather-poll-details.png)
+
+![Poll screen](https://uploads.codesandbox.io/uploads/user/7edac254-d746-46cc-9d29-fbfd1d4a91e6/as3J-udacity-would-you-rather-poll-details.png)
+
 * Location at [ questions/:question_id ]
 * Each Poll will show:
     * Text: “Would You Rather...”
@@ -37,7 +50,7 @@ https://xd.adobe.com/view/2f221ea8-cfd5-4869-6d2c-34addcaecbc9-5913/?hints=off
     * Two scenarios that are selectable
 * The user response should be recorded
 
-![Poll results screen](https://uploads.codesandbox.io/uploads/user/7edac254-d746-46cc-9d29-fbfd1d4a91e6/mBiR-udacity-would-you-rather-poll-results.png)
+![Poll results screen](https://uploads.codesandbox.io/uploads/user/7edac254-d746-46cc-9d29-fbfd1d4a91e6/E-bR-udacity-would-you-rather-poll-results.png)
 
 * All information of an answered poll should be displayed
 * The user response should be highlighted
@@ -49,11 +62,17 @@ https://xd.adobe.com/view/2f221ea8-cfd5-4869-6d2c-34addcaecbc9-5913/?hints=off
 * A user can only vote once per poll
 * A user is not allowed to change their answer after they’ve voted
 * The poll should appear at the top of the answered list at Home
+
 #### Error
-![Error screen](https://uploads.codesandbox.io/uploads/user/7edac254-d746-46cc-9d29-fbfd1d4a91e6/rjzv-udacity-would-you-rather-error.png)
+
+![Error screen](https://uploads.codesandbox.io/uploads/user/7edac254-d746-46cc-9d29-fbfd1d4a91e6/PBTl-udacity-would-you-rather-error.png)
+
 * Show a 404 page if the user is trying to access a poll that does not exist.
+
 #### New Poll
-![New poll screen](https://uploads.codesandbox.io/uploads/user/7edac254-d746-46cc-9d29-fbfd1d4a91e6/Sq0B-udacity-would-you-rather-new-poll.png)
+
+![New poll screen](https://uploads.codesandbox.io/uploads/user/7edac254-d746-46cc-9d29-fbfd1d4a91e6/tS8a-udacity-would-you-rather-new-poll.png)
+
 * Location at [ /add ] 
 * New Poll should show:
     * Text: “Would You Rather” 
@@ -62,8 +81,11 @@ https://xd.adobe.com/view/2f221ea8-cfd5-4869-6d2c-34addcaecbc9-5913/?hints=off
 * Upon submission, a new poll should be created
 * The user is redirected to the Home
 * The new poll appears at the top of the unanswered listing.
+
 #### Leaderboard
-![Leaderboard view](https://uploads.codesandbox.io/uploads/user/7edac254-d746-46cc-9d29-fbfd1d4a91e6/uu1f-udacity-would-you-rather-leaderboard.png)
+
+![Leaderboard view](https://uploads.codesandbox.io/uploads/user/7edac254-d746-46cc-9d29-fbfd1d4a91e6/Fbsw-udacity-would-you-rather-leaderboard.png)
+
 * Location at [ /leaderboard ] 
 * Each User Scorecard will show:
     * Username
@@ -72,9 +94,12 @@ https://xd.adobe.com/view/2f221ea8-cfd5-4869-6d2c-34addcaecbc9-5913/?hints=off
     * Number of questions the user answered
 * Users should be ordered in descending order based on the sum of:
     * the number of questions asked by the user
-    * the number of questions answered by the user\
+    * the number of questions answered by the user
+
 ### Elements
+
 #### Navigation
+
 * Navigation is hidden until user logs in
 * Link elements:
     * Home [ / ]
@@ -82,35 +107,51 @@ https://xd.adobe.com/view/2f221ea8-cfd5-4869-6d2c-34addcaecbc9-5913/?hints=off
     * Leaderboard [ /leaderboard ]
     * Logout [ / ]
 * Show username and avatar when logged in
+
 # Components
+
 ## Presentational
+
 ### Login
+
 * App
     * Login
+
 ### Home
+
 * App
     * Navigation
     * Answered List
         * Poll Preview
     * Unanswered List
         * Poll Preview
+
 ### Poll Detail
+
 * App
     * Navigation
     * Poll
     * Poll Result
+
 ### Error
+
 * App
+
 ### New Poll
+
 * App
     * Navigation
     * New Poll
+
 ### Leaderboard
+
 * App
     * Navigation
     * Scorecard List
         * Scorecard
+
 ### All Components
+
 * App
 * Login
 * Navigation
@@ -121,29 +162,50 @@ https://xd.adobe.com/view/2f221ea8-cfd5-4869-6d2c-34addcaecbc9-5913/?hints=off
 * New Poll
 * Scorecard List
 * Scorecard
+
 ## Actions
+
 ### Login
+
 * Get Authorized User from a list Authorized Users
 * Set Authorized User
+
 ### Poll Preview List
+
 * Get the Poll Previews
+
 ### Poll Preview
+
 * Get a specific Poll Preview from a list of Poll Previews
+
 ### Poll
+
 * Get a specific Poll from a list of Polls
 * Get Authorized User so User can select a scenario
+
 ### Poll Result
+
 * Get a specific Poll Result from a list of Poll Results
+
 ### New Poll
+
 * Get Authorized User so User can create new Poll
 * Set the scenarios of the new Poll
+
 ### Scorecard List
+
 * Get the Scorecards
+
 ### Scorecard
+
 * Get a specific Scorecard from a list of Scorecards
+
 # Data
+
 ## Database
+
 ### Users
+
 ```
 let users = {
     sarahedo: {
@@ -163,7 +225,9 @@ let users = {
     }
 }
 ```
+
 ### Questions
+
 ```
 let questions = {
     "8xf0y6ziyjabvozdd253nd": {
@@ -181,5 +245,7 @@ let questions = {
     }
 }
 ```
+
 ## Store
+
 ![Diagram of the data store. Users, questions and answers data boxes resides in the Store box.](https://uploads.codesandbox.io/uploads/user/7edac254-d746-46cc-9d29-fbfd1d4a91e6/fsN9-udacity-would-you-rather-store.png)
