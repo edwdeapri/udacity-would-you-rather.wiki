@@ -4,6 +4,7 @@ https://xd.adobe.com/view/2f221ea8-cfd5-4869-6d2c-34addcaecbc9-5913/?hints=off
 ## Requirements
 ### Views
 #### Login
+![Login screen for application](https://uploads.codesandbox.io/uploads/user/7edac254-d746-46cc-9d29-fbfd1d4a91e6/JF3x-udacity-would-you-rather-login.png)
 * Location at root
 * Form element for selecting from a list of users
 * Button element for sign in
@@ -12,6 +13,7 @@ https://xd.adobe.com/view/2f221ea8-cfd5-4869-6d2c-34addcaecbc9-5913/?hints=off
     * The user is asked to sign in
     * Redirected to requested page or Error.
 #### Home
+![Home screen for application](https://uploads.codesandbox.io/uploads/user/7edac254-d746-46cc-9d29-fbfd1d4a91e6/ScCV-udacity-would-you-rather-home.png)
 * Location at [ / ]
 * Poll Previews sorted into two listings:
     * Answered
@@ -27,12 +29,16 @@ https://xd.adobe.com/view/2f221ea8-cfd5-4869-6d2c-34addcaecbc9-5913/?hints=off
     * Teaser of the scenarios
     * A view poll button that links to Poll Detail
 #### Poll Detail
+![Poll screen](https://uploads.codesandbox.io/uploads/user/7edac254-d746-46cc-9d29-fbfd1d4a91e6/Uobr-udacity-would-you-rather-poll-details.png)
 * Location at [ questions/:question_id ]
 * Each Poll will show:
     * Text: “Would You Rather...”
     * User avatar who posted the polling question
     * Two scenarios that are selectable
 * The user response should be recorded
+
+![Poll results screen](https://uploads.codesandbox.io/uploads/user/7edac254-d746-46cc-9d29-fbfd1d4a91e6/mBiR-udacity-would-you-rather-poll-results.png)
+
 * All information of an answered poll should be displayed
 * The user response should be highlighted
 * Each Poll Result will show:
@@ -44,8 +50,10 @@ https://xd.adobe.com/view/2f221ea8-cfd5-4869-6d2c-34addcaecbc9-5913/?hints=off
 * A user is not allowed to change their answer after they’ve voted
 * The poll should appear at the top of the answered list at Home
 #### Error
+![Error screen](https://uploads.codesandbox.io/uploads/user/7edac254-d746-46cc-9d29-fbfd1d4a91e6/rjzv-udacity-would-you-rather-error.png)
 * Show a 404 page if the user is trying to access a poll that does not exist.
 #### New Poll
+![New poll screen](https://uploads.codesandbox.io/uploads/user/7edac254-d746-46cc-9d29-fbfd1d4a91e6/Sq0B-udacity-would-you-rather-new-poll.png)
 * Location at [ /add ] 
 * New Poll should show:
     * Text: “Would You Rather” 
@@ -55,6 +63,7 @@ https://xd.adobe.com/view/2f221ea8-cfd5-4869-6d2c-34addcaecbc9-5913/?hints=off
 * The user is redirected to the Home
 * The new poll appears at the top of the unanswered listing.
 #### Leaderboard
+![Leaderboard view](https://uploads.codesandbox.io/uploads/user/7edac254-d746-46cc-9d29-fbfd1d4a91e6/uu1f-udacity-would-you-rather-leaderboard.png)
 * Location at [ /leaderboard ] 
 * Each User Scorecard will show:
     * Username
@@ -173,5 +182,4 @@ let questions = {
 }
 ```
 ## Store
- 
-
+![Diagram of the data store. Users, questions and answers data boxes resides in the Store box.](https://uploads.codesandbox.io/uploads/user/7edac254-d746-46cc-9d29-fbfd1d4a91e6/fsN9-udacity-would-you-rather-store.png)
